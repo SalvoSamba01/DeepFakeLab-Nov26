@@ -1,0 +1,17 @@
+model,prompt,sec,peak_gb
+sd15,ritratto,1.2,3.2
+sd15,mani,0.8,3.2
+sd15,testo,0.8,3.2
+sd15,gruppo,0.8,3.2
+sdxl,ritratto,3.5,10.5
+sdxl,mani,3.5,10.5
+sdxl,testo,3.5,10.5
+sdxl,gruppo,3.5,10.5
+zimage,ritratto,4.8,21.7
+zimage,mani,3.7,21.7
+zimage,testo,3.7,21.7
+zimage,gruppo,3.7,21.7
+flux2klein,ritratto,1.1,17.3
+flux2klein,mani,1.1,17.3
+flux2klein,testo,1.1,17.3
+flux2klein,gruppo,1.1,17.3

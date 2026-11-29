@@ -1,0 +1,1190 @@
+{
+ "seed_durata__ltx_seed_0.mp4": {
+  "subject_consistency": 0.962922259233892,
+  "background_consistency": 0.9712931315104166,
+  "temporal_flickering": 0.9873039853339102,
+  "motion_smoothness": 0.99419116122011,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5842746496200562,
+  "imaging_quality": 42.39844843284371
+ },
+ "i2v__seed_5.mp4": {
+  "subject_consistency": 0.9894563313573599,
+  "background_consistency": 0.9775263468424479,
+  "temporal_flickering": 0.9844585110159482,
+  "motion_smoothness": 0.9902397646310124,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5644598007202148,
+  "imaging_quality": 74.68310672720683
+ },
+ "coppie_wan__id44_0005.mp4": {
+  "subject_consistency": 0.9602623423561454,
+  "background_consistency": 0.948577880859375,
+  "temporal_flickering": 0.9932524363199869,
+  "motion_smoothness": 0.9945374613493876,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5263462662696838,
+  "imaging_quality": 61.94995876194275
+ },
+ "prompt_wan__wan_microv_cammina_lentamente.mp4": {
+  "subject_consistency": 0.9425763050094247,
+  "background_consistency": 0.9329299926757812,
+  "temporal_flickering": 0.9895194109748392,
+  "motion_smoothness": 0.9940256672386057,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4167506694793701,
+  "imaging_quality": 48.33256090301828
+ },
+ "prompt_wan__wan_guidance_3.0.mp4": {
+  "subject_consistency": 0.9534520109494528,
+  "background_consistency": 0.9218597412109375,
+  "temporal_flickering": 0.9577591802559647,
+  "motion_smoothness": 0.9767472051142394,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6851174235343933,
+  "imaging_quality": 47.38667714227106
+ },
+ "i2v__seed_2.mp4": {
+  "subject_consistency": 0.956322711892426,
+  "background_consistency": 0.9691747029622396,
+  "temporal_flickering": 0.9929354368471632,
+  "motion_smoothness": 0.9952831535289216,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5641064643859863,
+  "imaging_quality": 72.50814245165009
+ },
+ "coppie_wan__id9_0002.mp4": {
+  "subject_consistency": 0.9927157402659456,
+  "background_consistency": 0.9779586791992188,
+  "temporal_flickering": 0.9979572106810177,
+  "motion_smoothness": 0.9967430990505841,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5645631551742554,
+  "imaging_quality": 57.58824743683805
+ },
+ "i2v__i2v_P2_azione.mp4": {
+  "subject_consistency": 0.9330195380995671,
+  "background_consistency": 0.9483591715494791,
+  "temporal_flickering": 0.9823037297117944,
+  "motion_smoothness": 0.9916995301404018,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5291939973831177,
+  "imaging_quality": 72.44770411855167
+ },
+ "coppie_wan__00190.mp4": {
+  "subject_consistency": 0.9657052212084333,
+  "background_consistency": 0.9258143107096354,
+  "temporal_flickering": 0.9895883045944514,
+  "motion_smoothness": 0.9927102989620633,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4450756907463074,
+  "imaging_quality": 64.30010262715447
+ },
+ "coppie_wan__00141.mp4": {
+  "subject_consistency": 0.9747379412874579,
+  "background_consistency": 0.9734242757161459,
+  "temporal_flickering": 0.9908062626333798,
+  "motion_smoothness": 0.9933963941852512,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5536733269691467,
+  "imaging_quality": 52.801601567219215
+ },
+ "coppie_wan__00010.mp4": {
+  "subject_consistency": 0.9631161388630668,
+  "background_consistency": 0.9743448893229166,
+  "temporal_flickering": 0.9888298062717213,
+  "motion_smoothness": 0.9913970805980541,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5243068933486938,
+  "imaging_quality": 75.20946892020629
+ },
+ "prompt_wan__wan_microv_corre.mp4": {
+  "subject_consistency": 0.899953454422454,
+  "background_consistency": 0.8958943684895834,
+  "temporal_flickering": 0.9515183392693015,
+  "motion_smoothness": 0.9885494478393098,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5322813391685486,
+  "imaging_quality": 49.542668372085416
+ },
+ "prompt_wan__wan_microv_base.mp4": {
+  "subject_consistency": 0.8854972201709946,
+  "background_consistency": 0.9001083374023438,
+  "temporal_flickering": 0.9677951887542127,
+  "motion_smoothness": 0.9892277330548049,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5504182577133179,
+  "imaging_quality": 52.27978975748278
+ },
+ "coppie_wan__00017.mp4": {
+  "subject_consistency": 0.9913906129077077,
+  "background_consistency": 0.98565673828125,
+  "temporal_flickering": 0.9919146528431013,
+  "motion_smoothness": 0.9928863397610733,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5061758756637573,
+  "imaging_quality": 62.46512293078236
+ },
+ "prompt_wan__wan_scala_0.mp4": {
+  "subject_consistency": 0.9458473653843006,
+  "background_consistency": 0.9342447916666666,
+  "temporal_flickering": 0.9517486721861597,
+  "motion_smoothness": 0.9775801653697114,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4049319922924042,
+  "imaging_quality": 67.87420697556328
+ },
+ "seed_durata__ltx_micro_giorno.mp4": {
+  "subject_consistency": 0.9626843395332495,
+  "background_consistency": 0.9637095133463541,
+  "temporal_flickering": 0.9940843675650802,
+  "motion_smoothness": 0.9960713889344326,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5608785152435303,
+  "imaging_quality": 67.5290803417717
+ },
+ "coppie_wan__id38_0008.mp4": {
+  "subject_consistency": 0.9674383783712983,
+  "background_consistency": 0.955291748046875,
+  "temporal_flickering": 0.9884159209681492,
+  "motion_smoothness": 0.9912081257190579,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4757625460624695,
+  "imaging_quality": 46.019258046887586
+ },
+ "prompt_wan__wan_microv_autobus_rosso.mp4": {
+  "subject_consistency": 0.8768910778065523,
+  "background_consistency": 0.8808237711588541,
+  "temporal_flickering": 0.9496795317705939,
+  "motion_smoothness": 0.9821686302795802,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5334531664848328,
+  "imaging_quality": 42.53960619267729
+ },
+ "coppie_ltx__00269.mp4": {
+  "subject_consistency": 0.9739667469014724,
+  "background_consistency": 0.9565480550130209,
+  "temporal_flickering": 0.9935929714464674,
+  "motion_smoothness": 0.9952129802412976,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.45576387643814087,
+  "imaging_quality": 61.900899710114466
+ },
+ "i2v__i2v_P3_dettagliato.mp4": {
+  "subject_consistency": 0.9681827869887153,
+  "background_consistency": 0.9513320922851562,
+  "temporal_flickering": 0.983233663147571,
+  "motion_smoothness": 0.9921115349735061,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5559083223342896,
+  "imaging_quality": 74.50876294952079
+ },
+ "modelli__wan22_5b_persona.mp4": {
+  "subject_consistency": 0.9331906568259001,
+  "background_consistency": 0.9585647583007812,
+  "temporal_flickering": 0.9820990263247023,
+  "motion_smoothness": 0.9945752644288609,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6635246276855469,
+  "imaging_quality": 49.54522917442715
+ },
+ "seed_durata__h3_fl2va_primo_e_ultimo.mp4": {
+  "subject_consistency": 0.9441681223187021,
+  "background_consistency": 0.9389509495680894,
+  "temporal_flickering": 0.9926755797629263,
+  "motion_smoothness": 0.9939714586411225,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5488013029098511,
+  "imaging_quality": 75.4954172565091
+ },
+ "coppie_wan__00247.mp4": {
+  "subject_consistency": 0.9882203694432974,
+  "background_consistency": 0.9770940144856771,
+  "temporal_flickering": 0.996289084705652,
+  "motion_smoothness": 0.9960924710583323,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5249353051185608,
+  "imaging_quality": 41.957162365470964
+ },
+ "coppie_ltx__id2_0003.mp4": {
+  "subject_consistency": 0.9962204582989216,
+  "background_consistency": 0.9783096313476562,
+  "temporal_flickering": 0.9989885145542668,
+  "motion_smoothness": 0.9972874795169872,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.43044644594192505,
+  "imaging_quality": 49.061361135895716
+ },
+ "coppie_wan__id51_0009.mp4": {
+  "subject_consistency": 0.9454775790994366,
+  "background_consistency": 0.9517567952473959,
+  "temporal_flickering": 0.9882945331872678,
+  "motion_smoothness": 0.9909953469544454,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.49596941471099854,
+  "imaging_quality": 57.32284471177563
+ },
+ "coppie_wan__id19_0007.mp4": {
+  "subject_consistency": 0.9882829546307524,
+  "background_consistency": 0.9708735148111979,
+  "temporal_flickering": 0.9958543291278914,
+  "motion_smoothness": 0.9957165125927894,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5407775044441223,
+  "imaging_quality": 43.31388276876862
+ },
+ "prompt_wan__wan_microv_cappotto_viola.mp4": {
+  "subject_consistency": 0.9052034771690766,
+  "background_consistency": 0.9043223063151041,
+  "temporal_flickering": 0.9703455083510455,
+  "motion_smoothness": 0.987224774303919,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5212483406066895,
+  "imaging_quality": 62.26809782834397
+ },
+ "prompt_wan__ltx2_livello1.mp4": {
+  "subject_consistency": 0.9660323364660144,
+  "background_consistency": 0.9629745483398438,
+  "temporal_flickering": 0.9922758275387333,
+  "motion_smoothness": 0.9943915985594994,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5770037174224854,
+  "imaging_quality": 49.496610031914464
+ },
+ "i2v__micro_ride.mp4": {
+  "subject_consistency": 0.9502463287984332,
+  "background_consistency": 0.9077123006184896,
+  "temporal_flickering": 0.9670053070666743,
+  "motion_smoothness": 0.9781302471508091,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5258080363273621,
+  "imaging_quality": 65.2264267046427
+ },
+ "coppie_ltx__00194.mp4": {
+  "subject_consistency": 0.974305480097731,
+  "background_consistency": 0.9693171183268229,
+  "temporal_flickering": 0.9894637762331495,
+  "motion_smoothness": 0.9936759679665492,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6137838363647461,
+  "imaging_quality": 64.99757369523196
+ },
+ "coppie_wan__00207.mp4": {
+  "subject_consistency": 0.9747296537583073,
+  "background_consistency": 0.9593531290690104,
+  "temporal_flickering": 0.9907317787993188,
+  "motion_smoothness": 0.9933506754748442,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4499497413635254,
+  "imaging_quality": 60.884216465900856
+ },
+ "coppie_wan__id17_0001.mp4": {
+  "subject_consistency": 0.9826960864787301,
+  "background_consistency": 0.9725672403971354,
+  "temporal_flickering": 0.9952699343363444,
+  "motion_smoothness": 0.9956730093571614,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.38087689876556396,
+  "imaging_quality": 44.14561497796442
+ },
+ "prompt_wan__wan_seed_3.mp4": {
+  "subject_consistency": 0.9604921188826362,
+  "background_consistency": 0.9615529378255209,
+  "temporal_flickering": 0.981737091962029,
+  "motion_smoothness": 0.9921914088276537,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6085623502731323,
+  "imaging_quality": 43.78212977930443
+ },
+ "i2v__micro_gira_velocemente.mp4": {
+  "subject_consistency": 0.910751043818891,
+  "background_consistency": 0.9283218383789062,
+  "temporal_flickering": 0.9804194861767339,
+  "motion_smoothness": 0.9929939756446835,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5303314924240112,
+  "imaging_quality": 71.00027155138783
+ },
+ "i2v__i2v_P1_generico.mp4": {
+  "subject_consistency": 0.961559823093315,
+  "background_consistency": 0.9669977823893229,
+  "temporal_flickering": 0.9766880465488808,
+  "motion_smoothness": 0.9834773666971703,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5511235594749451,
+  "imaging_quality": 71.62441721650742
+ },
+ "prompt_wan__wan_seed_4.mp4": {
+  "subject_consistency": 0.8899136548861861,
+  "background_consistency": 0.9097239176432291,
+  "temporal_flickering": 0.9753691336687873,
+  "motion_smoothness": 0.9848615650645608,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4776608943939209,
+  "imaging_quality": 36.01321560574561
+ },
+ "seed_durata__wan_97f_480p.mp4": {
+  "subject_consistency": 0.9662183563535413,
+  "background_consistency": 0.9439798990885416,
+  "temporal_flickering": 0.9917098428688798,
+  "motion_smoothness": 0.9934520879512885,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5562463998794556,
+  "imaging_quality": 56.619905176850935
+ },
+ "prompt_wan__wan_scala_1.mp4": {
+  "subject_consistency": 0.895473763657113,
+  "background_consistency": 0.888336181640625,
+  "temporal_flickering": 0.9185452330346201,
+  "motion_smoothness": 0.9626627738504702,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.45836976170539856,
+  "imaging_quality": 58.45944178473089
+ },
+ "prompt_wan__wan_struttura_statica.mp4": {
+  "subject_consistency": 0.9844684520115455,
+  "background_consistency": 0.9604034423828125,
+  "temporal_flickering": 0.99069670976377,
+  "motion_smoothness": 0.9929752619850803,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5461685061454773,
+  "imaging_quality": 63.7132875501495
+ },
+ "prompt_wan__wan_guidance_1.0.mp4": {
+  "subject_consistency": 0.9193506290515264,
+  "background_consistency": 0.8998082478841146,
+  "temporal_flickering": 0.9344000648049747,
+  "motion_smoothness": 0.9605509489202332,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6142447590827942,
+  "imaging_quality": 42.78769624847727
+ },
+ "i2v__micro_gira_lentamente.mp4": {
+  "subject_consistency": 0.928948987275362,
+  "background_consistency": 0.9404118855794271,
+  "temporal_flickering": 0.9839889713362151,
+  "motion_smoothness": 0.993172831378995,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.517098605632782,
+  "imaging_quality": 71.62889484523498
+ },
+ "coppie_wan__id47_0000.mp4": {
+  "subject_consistency": 0.975986510515213,
+  "background_consistency": 0.9526596069335938,
+  "temporal_flickering": 0.992035920012231,
+  "motion_smoothness": 0.9940314553661803,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5560867190361023,
+  "imaging_quality": 54.87613209989882
+ },
+ "coppie_wan__id4_0006.mp4": {
+  "subject_consistency": 0.9590132419640819,
+  "background_consistency": 0.9498062133789062,
+  "temporal_flickering": 0.989406540814568,
+  "motion_smoothness": 0.9932534791285696,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.539320170879364,
+  "imaging_quality": 62.951127121128984
+ },
+ "coppie_ltx__id51_0009.mp4": {
+  "subject_consistency": 0.9467420093715191,
+  "background_consistency": 0.9638900756835938,
+  "temporal_flickering": 0.9939579332576078,
+  "motion_smoothness": 0.9952645432715322,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.45349928736686707,
+  "imaging_quality": 53.49678255848049
+ },
+ "coppie_wan__id33_0003.mp4": {
+  "subject_consistency": 0.9770129906634489,
+  "background_consistency": 0.9697901407877604,
+  "temporal_flickering": 0.9944718178580789,
+  "motion_smoothness": 0.9955421837326748,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.47928208112716675,
+  "imaging_quality": 64.28567768372211
+ },
+ "riferimenti__h3_ref2va_cammina.mp4": {
+  "subject_consistency": 0.966967608385939,
+  "background_consistency": 0.9180263116107723,
+  "temporal_flickering": 0.9638068367453182,
+  "motion_smoothness": 0.9881287536754404,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5801984071731567,
+  "imaging_quality": 72.68254218562957
+ },
+ "coppie_wan__00140.mp4": {
+  "subject_consistency": 0.9800759246572852,
+  "background_consistency": 0.9600423177083334,
+  "temporal_flickering": 0.9905943290860045,
+  "motion_smoothness": 0.9939304663464914,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5163030028343201,
+  "imaging_quality": 47.073639899185025
+ },
+ "seed_durata__wan_97f_704p.mp4": {
+  "subject_consistency": 0.9565061246976256,
+  "background_consistency": 0.9831644694010416,
+  "temporal_flickering": 0.9981613604461446,
+  "motion_smoothness": 0.9972311230314017,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.698755145072937,
+  "imaging_quality": 44.957427427940765
+ },
+ "seed_durata__h3_fl2va_primo.mp4": {
+  "subject_consistency": 0.9828339880559502,
+  "background_consistency": 0.9414479325457317,
+  "temporal_flickering": 0.9877576977598901,
+  "motion_smoothness": 0.9947904057828645,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.48414963483810425,
+  "imaging_quality": 74.7266830936555
+ },
+ "seed_durata__h3_t2va_breve.mp4": {
+  "subject_consistency": 0.835610576519152,
+  "background_consistency": 0.8946840860010162,
+  "temporal_flickering": 0.9304534238927504,
+  "motion_smoothness": 0.9881051340239314,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.48145219683647156,
+  "imaging_quality": 52.722307451309696
+ },
+ "i2v__seed_3.mp4": {
+  "subject_consistency": 0.9210701305419207,
+  "background_consistency": 0.9392267862955729,
+  "temporal_flickering": 0.9870150210810643,
+  "motion_smoothness": 0.9933243136056595,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5100317597389221,
+  "imaging_quality": 72.33114175698192
+ },
+ "coppie_wan__id21_0001.mp4": {
+  "subject_consistency": 0.9859761151795586,
+  "background_consistency": 0.960540771484375,
+  "temporal_flickering": 0.9957278490066528,
+  "motion_smoothness": 0.9952017640755846,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5881541967391968,
+  "imaging_quality": 34.25057692380295
+ },
+ "seed_durata__ltx_seed_1.mp4": {
+  "subject_consistency": 0.9622139623388648,
+  "background_consistency": 0.9545160929361979,
+  "temporal_flickering": 0.9857709968791288,
+  "motion_smoothness": 0.9931385863061045,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6476309895515442,
+  "imaging_quality": 45.71457774368758
+ },
+ "i2v__seed_4.mp4": {
+  "subject_consistency": 0.9929199159766237,
+  "background_consistency": 0.9795608520507812,
+  "temporal_flickering": 0.9935352788251989,
+  "motion_smoothness": 0.9951115735162419,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5749956965446472,
+  "imaging_quality": 75.13287550149505
+ },
+ "seed_durata__ltx_micro_lentamente.mp4": {
+  "subject_consistency": 0.9725014409050345,
+  "background_consistency": 0.9793574015299479,
+  "temporal_flickering": 0.9966161671806785,
+  "motion_smoothness": 0.9966067916687278,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6104699373245239,
+  "imaging_quality": 39.22967792786274
+ },
+ "prompt_wan__wan_seed_5.mp4": {
+  "subject_consistency": 0.9511313677454988,
+  "background_consistency": 0.9279378255208334,
+  "temporal_flickering": 0.9752091725667318,
+  "motion_smoothness": 0.9888648439491203,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5352820158004761,
+  "imaging_quality": 37.48184329947245
+ },
+ "seed_durata__ltx_micro_corre.mp4": {
+  "subject_consistency": 0.9204762087514003,
+  "background_consistency": 0.9805704752604166,
+  "temporal_flickering": 0.9985201527090634,
+  "motion_smoothness": 0.9974847367646128,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6515844464302063,
+  "imaging_quality": 48.216507901850434
+ },
+ "coppie_ltx__00285.mp4": {
+  "subject_consistency": 0.989494612130026,
+  "background_consistency": 0.9657770792643229,
+  "temporal_flickering": 0.9936723484712489,
+  "motion_smoothness": 0.9953548606963979,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4603375196456909,
+  "imaging_quality": 50.82606781635088
+ },
+ "modelli__ltx2_persona.mp4": {
+  "subject_consistency": 0.9859619411329429,
+  "background_consistency": 0.9645772298177083,
+  "temporal_flickering": 0.9945898027981028,
+  "motion_smoothness": 0.9958327469171262,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.7069955468177795,
+  "imaging_quality": 47.03374900502607
+ },
+ "coppie_wan__00111.mp4": {
+  "subject_consistency": 0.994371695133547,
+  "background_consistency": 0.9764938354492188,
+  "temporal_flickering": 0.9955589107438629,
+  "motion_smoothness": 0.996325803270527,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5877310037612915,
+  "imaging_quality": 55.11943746350475
+ },
+ "prompt_wan__wan_seed_2.mp4": {
+  "subject_consistency": 0.9173059066136678,
+  "background_consistency": 0.9351577758789062,
+  "temporal_flickering": 0.9822522518681545,
+  "motion_smoothness": 0.9861491468457375,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5381439924240112,
+  "imaging_quality": 42.27064002912069
+ },
+ "coppie_ltx__00138.mp4": {
+  "subject_consistency": 0.9968684213235974,
+  "background_consistency": 0.9820022583007812,
+  "temporal_flickering": 0.9979486056402618,
+  "motion_smoothness": 0.9967446630556859,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4603249430656433,
+  "imaging_quality": 41.443860830719935
+ },
+ "modelli__wan22_14b_persona.mp4": {
+  "subject_consistency": 0.9478074491024018,
+  "background_consistency": 0.9523773193359375,
+  "temporal_flickering": 0.9783504448684992,
+  "motion_smoothness": 0.9931483938844635,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6711208820343018,
+  "imaging_quality": 56.4288511864933
+ },
+ "prompt_wan__ltx2_livello0.mp4": {
+  "subject_consistency": 0.993954909654955,
+  "background_consistency": 0.990020751953125,
+  "temporal_flickering": 0.9989125630434822,
+  "motion_smoothness": 0.9974651239016996,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.526636004447937,
+  "imaging_quality": 54.19930334189503
+ },
+ "coppie_wan__id24_0003.mp4": {
+  "subject_consistency": 0.9360457962999741,
+  "background_consistency": 0.9331817626953125,
+  "temporal_flickering": 0.9942173078948376,
+  "motion_smoothness": 0.994859435199912,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5305010676383972,
+  "imaging_quality": 68.11705654183613
+ },
+ "prompt_wan__wan_passi_10.mp4": {
+  "subject_consistency": 0.9735055842126409,
+  "background_consistency": 0.9548467000325521,
+  "temporal_flickering": 0.9942425970937692,
+  "motion_smoothness": 0.9955202530884928,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.678156852722168,
+  "imaging_quality": 44.697101632344356
+ },
+ "i2v__i2v.mp4": {
+  "subject_consistency": 0.980136297022303,
+  "background_consistency": 0.9648946126302084,
+  "temporal_flickering": 0.9872471528894761,
+  "motion_smoothness": 0.993335487229589,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5622115731239319,
+  "imaging_quality": 74.88433059220462
+ },
+ "prompt_wan__wan_passi_50.mp4": {
+  "subject_consistency": 0.9808801192169389,
+  "background_consistency": 0.9558842976888021,
+  "temporal_flickering": 0.9663096484015969,
+  "motion_smoothness": 0.9791919072149426,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.642551839351654,
+  "imaging_quality": 50.79290063602408
+ },
+ "coppie_ltx__id3_0003.mp4": {
+  "subject_consistency": 0.9880057886863748,
+  "background_consistency": 0.9758885701497396,
+  "temporal_flickering": 0.9971246908692752,
+  "motion_smoothness": 0.996632975638562,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.46173110604286194,
+  "imaging_quality": 66.0470876005507
+ },
+ "prompt_wan__wan_seed_1.mp4": {
+  "subject_consistency": 0.9847207069396973,
+  "background_consistency": 0.9458719889322916,
+  "temporal_flickering": 0.9947220816331751,
+  "motion_smoothness": 0.9949608605113498,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.48959317803382874,
+  "imaging_quality": 36.62589492011316
+ },
+ "seed_durata__wan_49f_480p.mp4": {
+  "subject_consistency": 0.9609113788853089,
+  "background_consistency": 0.9539845784505209,
+  "temporal_flickering": 0.9897873177247889,
+  "motion_smoothness": 0.9887678747324695,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5521718263626099,
+  "imaging_quality": 75.76378475889868
+ },
+ "coppie_wan__id40_0003.mp4": {
+  "subject_consistency": 0.9883282308777174,
+  "background_consistency": 0.9559911092122396,
+  "temporal_flickering": 0.993374171444014,
+  "motion_smoothness": 0.9949336068562693,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4715336859226227,
+  "imaging_quality": 53.959502662580036
+ },
+ "prompt_wan__wan_seed_6.mp4": {
+  "subject_consistency": 0.884874550315241,
+  "background_consistency": 0.8987909952799479,
+  "temporal_flickering": 0.9532430200015798,
+  "motion_smoothness": 0.983865768017499,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4550406038761139,
+  "imaging_quality": 43.873799471511056
+ },
+ "seed_durata__ltx_micro_cappotto_verde.mp4": {
+  "subject_consistency": 0.948167908936739,
+  "background_consistency": 0.9591649373372396,
+  "temporal_flickering": 0.9865513147092333,
+  "motion_smoothness": 0.9940346107676831,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.49932751059532166,
+  "imaging_quality": 42.34411062653532
+ },
+ "modelli__wan22_5b_parlato.mp4": {
+  "subject_consistency": 0.9841701236243049,
+  "background_consistency": 0.9675470987955729,
+  "temporal_flickering": 0.9868787513059728,
+  "motion_smoothness": 0.9932957312224477,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6371108293533325,
+  "imaging_quality": 71.78478296024284
+ },
+ "coppie_wan__id41_0005.mp4": {
+  "subject_consistency": 0.968664619140327,
+  "background_consistency": 0.9494145711263021,
+  "temporal_flickering": 0.9851439691057392,
+  "motion_smoothness": 0.9912224831923939,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.453553169965744,
+  "imaging_quality": 67.67660314029025
+ },
+ "coppie_wan__00160.mp4": {
+  "subject_consistency": 0.9836594881489873,
+  "background_consistency": 0.9795405069986979,
+  "temporal_flickering": 0.9934745578204884,
+  "motion_smoothness": 0.9939872055012157,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4851844608783722,
+  "imaging_quality": 51.634330316917186
+ },
+ "coppie_wan__id2_0003.mp4": {
+  "subject_consistency": 0.9788705439617237,
+  "background_consistency": 0.9337005615234375,
+  "temporal_flickering": 0.9910943601645675,
+  "motion_smoothness": 0.9931548116513587,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.46636655926704407,
+  "imaging_quality": 58.46836770441114
+ },
+ "coppie_wan__id52_0006.mp4": {
+  "subject_consistency": 0.9637864716351032,
+  "background_consistency": 0.9212214152018229,
+  "temporal_flickering": 0.9891746679941813,
+  "motion_smoothness": 0.9933843555533548,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5068061351776123,
+  "imaging_quality": 62.22314055924563
+ },
+ "i2v__micro_annuisce.mp4": {
+  "subject_consistency": 0.994547658910354,
+  "background_consistency": 0.982635498046875,
+  "temporal_flickering": 0.9940078646528955,
+  "motion_smoothness": 0.9940947257141026,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5661450624465942,
+  "imaging_quality": 74.5615273701776
+ },
+ "seed_durata__wan_145f_480p.mp4": {
+  "subject_consistency": 0.9031289298501279,
+  "background_consistency": 0.9123348659939237,
+  "temporal_flickering": 0.9747671033821854,
+  "motion_smoothness": 0.9865987016226689,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5193260312080383,
+  "imaging_quality": 55.836813617574755
+ },
+ "prompt_wan__wan_struttura_tag.mp4": {
+  "subject_consistency": 0.9337299677232901,
+  "background_consistency": 0.9420852661132812,
+  "temporal_flickering": 0.9696908894707175,
+  "motion_smoothness": 0.9837949170470138,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6181538701057434,
+  "imaging_quality": 70.76573786784694
+ },
+ "coppie_wan__id43_0009.mp4": {
+  "subject_consistency": 0.9642683304846287,
+  "background_consistency": 0.9265899658203125,
+  "temporal_flickering": 0.9920225003186394,
+  "motion_smoothness": 0.9936688588335623,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.47152960300445557,
+  "imaging_quality": 52.64502810448715
+ },
+ "coppie_wan__id5_0003.mp4": {
+  "subject_consistency": 0.9895489659781257,
+  "background_consistency": 0.9683736165364584,
+  "temporal_flickering": 0.9979992672508838,
+  "motion_smoothness": 0.9969322533908752,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.45281800627708435,
+  "imaging_quality": 55.983605964896604
+ },
+ "prompt_wan__wan_scala_2.mp4": {
+  "subject_consistency": 0.8568187616765499,
+  "background_consistency": 0.9364293416341146,
+  "temporal_flickering": 0.9597528981227501,
+  "motion_smoothness": 0.9877500513621358,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.430067777633667,
+  "imaging_quality": 32.904882372040106
+ },
+ "prompt_wan__wan_struttura_camera.mp4": {
+  "subject_consistency": 0.9567057633151611,
+  "background_consistency": 0.9318695068359375,
+  "temporal_flickering": 0.9743385558034859,
+  "motion_smoothness": 0.9858249713021227,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5566893815994263,
+  "imaging_quality": 49.07943745249325
+ },
+ "prompt_wan__wan_struttura_azione.mp4": {
+  "subject_consistency": 0.8342369304349025,
+  "background_consistency": 0.8836898803710938,
+  "temporal_flickering": 0.962292760961196,
+  "motion_smoothness": 0.9883585810417583,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4685589075088501,
+  "imaging_quality": 35.533041826228505
+ },
+ "coppie_ltx__id50_0002.mp4": {
+  "subject_consistency": 0.9793651355430484,
+  "background_consistency": 0.9674784342447916,
+  "temporal_flickering": 0.9966955079751856,
+  "motion_smoothness": 0.9964383492023078,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4358174204826355,
+  "imaging_quality": 34.30470327003715
+ },
+ "coppie_wan__id4_0002.mp4": {
+  "subject_consistency": 0.9774671324218313,
+  "background_consistency": 0.9371693929036459,
+  "temporal_flickering": 0.9958115451476153,
+  "motion_smoothness": 0.9950684421722147,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5234884023666382,
+  "imaging_quality": 46.758948807863845
+ },
+ "coppie_wan__00285.mp4": {
+  "subject_consistency": 0.9795277348409096,
+  "background_consistency": 0.9730885823567709,
+  "temporal_flickering": 0.9884737603804644,
+  "motion_smoothness": 0.9923102152373536,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4544373154640198,
+  "imaging_quality": 58.5941015027233
+ },
+ "coppie_ltx__00111.mp4": {
+  "subject_consistency": 0.9961011633276939,
+  "background_consistency": 0.9763158162434896,
+  "temporal_flickering": 0.99663599542543,
+  "motion_smoothness": 0.9967136236577252,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5096172094345093,
+  "imaging_quality": 48.84653642005527
+ },
+ "coppie_ltx__id9_0002.mp4": {
+  "subject_consistency": 0.9896027337138852,
+  "background_consistency": 0.9716389973958334,
+  "temporal_flickering": 0.9975244818949232,
+  "motion_smoothness": 0.9968900402127268,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4837440252304077,
+  "imaging_quality": 53.52862643212387
+ },
+ "coppie_wan__00138.mp4": {
+  "subject_consistency": 0.9949621527145306,
+  "background_consistency": 0.9525019327799479,
+  "temporal_flickering": 0.9965426734849518,
+  "motion_smoothness": 0.9961584825661188,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5904785990715027,
+  "imaging_quality": 48.472920722568155
+ },
+ "coppie_wan__id54_0000.mp4": {
+  "subject_consistency": 0.952687201090157,
+  "background_consistency": 0.9513931274414062,
+  "temporal_flickering": 0.9885845259124157,
+  "motion_smoothness": 0.9913112552077682,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.620840311050415,
+  "imaging_quality": 43.18946334996174
+ },
+ "coppie_wan__00261.mp4": {
+  "subject_consistency": 0.9895595160002509,
+  "background_consistency": 0.9650141398111979,
+  "temporal_flickering": 0.9862999888027415,
+  "motion_smoothness": 0.9874308895701157,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6293514370918274,
+  "imaging_quality": 73.18194210406432
+ },
+ "seed_durata__ltx_seed_2.mp4": {
+  "subject_consistency": 0.8918372805540761,
+  "background_consistency": 0.9088719685872396,
+  "temporal_flickering": 0.9799029948664647,
+  "motion_smoothness": 0.9902087035695106,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5471176505088806,
+  "imaging_quality": 46.309244844102366
+ },
+ "prompt_wan__wan_microv_giorno.mp4": {
+  "subject_consistency": 0.9120176068196694,
+  "background_consistency": 0.8942337036132812,
+  "temporal_flickering": 0.9342806498209636,
+  "motion_smoothness": 0.9652274651152083,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.4673852026462555,
+  "imaging_quality": 66.67786458595512
+ },
+ "coppie_wan__id55_0001.mp4": {
+  "subject_consistency": 0.9820268054803213,
+  "background_consistency": 0.9719518025716146,
+  "temporal_flickering": 0.9780975940180759,
+  "motion_smoothness": 0.9891118967974627,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.46637335419654846,
+  "imaging_quality": 63.241256438579754
+ },
+ "i2v__seed_0.mp4": {
+  "subject_consistency": 0.9681827869887153,
+  "background_consistency": 0.9513320922851562,
+  "temporal_flickering": 0.983233663147571,
+  "motion_smoothness": 0.9921115349735061,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5559083223342896,
+  "imaging_quality": 74.50876294952079
+ },
+ "seed_durata__ltx_seed_5.mp4": {
+  "subject_consistency": 0.9411863964051008,
+  "background_consistency": 0.9565302530924479,
+  "temporal_flickering": 0.9829212506612142,
+  "motion_smoothness": 0.9922299351134678,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6213728189468384,
+  "imaging_quality": 39.99593833058151
+ },
+ "coppie_ltx__id55_0001.mp4": {
+  "subject_consistency": 0.9893999903773268,
+  "background_consistency": 0.9528477986653646,
+  "temporal_flickering": 0.991215789084341,
+  "motion_smoothness": 0.9947993535102063,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.464274525642395,
+  "imaging_quality": 51.250270096297115
+ },
+ "seed_durata__h3_t2va_dettagliato.mp4": {
+  "subject_consistency": 0.93562535105682,
+  "background_consistency": 0.9330459222560976,
+  "temporal_flickering": 0.9822959787705365,
+  "motion_smoothness": 0.9932441683829024,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6093599796295166,
+  "imaging_quality": 43.359540785512614
+ },
+ "modelli__ltx2_parlato.mp4": {
+  "subject_consistency": 0.7015391224374373,
+  "background_consistency": 0.8310953776041666,
+  "temporal_flickering": 0.9701235378489775,
+  "motion_smoothness": 0.983734470220606,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5358696579933167,
+  "imaging_quality": 61.736173314496504
+ },
+ "coppie_wan__00182.mp4": {
+  "subject_consistency": 0.8924819091334939,
+  "background_consistency": 0.9482421875,
+  "temporal_flickering": 0.9797605626723346,
+  "motion_smoothness": 0.9809729761028082,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5373708605766296,
+  "imaging_quality": 58.29388470993828
+ },
+ "modelli__wan22_14b_parlato.mp4": {
+  "subject_consistency": 0.9811667922884226,
+  "background_consistency": 0.9657928466796875,
+  "temporal_flickering": 0.9846970333772547,
+  "motion_smoothness": 0.9903379677909492,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5080350041389465,
+  "imaging_quality": 71.32949970386646
+ },
+ "prompt_wan__wan_passi_20.mp4": {
+  "subject_consistency": 0.9582952788720528,
+  "background_consistency": 0.9612655639648438,
+  "temporal_flickering": 0.9838547837500479,
+  "motion_smoothness": 0.988932466101536,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6704723238945007,
+  "imaging_quality": 51.5086818577088
+ },
+ "i2v__micro_guarda_giu.mp4": {
+  "subject_consistency": 0.980235451211532,
+  "background_consistency": 0.9647649129231771,
+  "temporal_flickering": 0.9910610601013782,
+  "motion_smoothness": 0.9945780896112804,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.572533905506134,
+  "imaging_quality": 72.85418032616684
+ },
+ "coppie_ltx__id54_0000.mp4": {
+  "subject_consistency": 0.9733568985636035,
+  "background_consistency": 0.9535039265950521,
+  "temporal_flickering": 0.992642523728165,
+  "motion_smoothness": 0.9960415286436061,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5059528946876526,
+  "imaging_quality": 35.87486402767221
+ },
+ "coppie_wan__id50_0002.mp4": {
+  "subject_consistency": 0.9720695993552605,
+  "background_consistency": 0.9638875325520834,
+  "temporal_flickering": 0.9953567373986337,
+  "motion_smoothness": 0.9954036312685034,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.44710758328437805,
+  "imaging_quality": 34.901347878053016
+ },
+ "prompt_wan__ltx2_livello2.mp4": {
+  "subject_consistency": 0.9368428230906526,
+  "background_consistency": 0.9656651814778646,
+  "temporal_flickering": 0.9894071345235788,
+  "motion_smoothness": 0.9947782342643433,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.7003176808357239,
+  "imaging_quality": 46.57003501026901
+ },
+ "prompt_wan__wan_seed_7.mp4": {
+  "subject_consistency": 0.9204164100810885,
+  "background_consistency": 0.9363377888997396,
+  "temporal_flickering": 0.987111307592953,
+  "motion_smoothness": 0.9889448705483239,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5579850673675537,
+  "imaging_quality": 41.59209910127306
+ },
+ "coppie_ltx__00190.mp4": {
+  "subject_consistency": 0.964786916350325,
+  "background_consistency": 0.9344278971354166,
+  "temporal_flickering": 0.9924396098828783,
+  "motion_smoothness": 0.9949844428916383,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.43629175424575806,
+  "imaging_quality": 61.49450840900854
+ },
+ "coppie_wan__id3_0003.mp4": {
+  "subject_consistency": 0.9890560957913598,
+  "background_consistency": 0.98126220703125,
+  "temporal_flickering": 0.9964972390848048,
+  "motion_smoothness": 0.9959027145942572,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4885867238044739,
+  "imaging_quality": 64.1771217424845
+ },
+ "i2v__seed_1.mp4": {
+  "subject_consistency": 0.9764741171772281,
+  "background_consistency": 0.9658635457356771,
+  "temporal_flickering": 0.9817095906126733,
+  "motion_smoothness": 0.9899592448483729,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6026875972747803,
+  "imaging_quality": 76.08306483632511
+ },
+ "prompt_wan__wan_guidance_8.0.mp4": {
+  "subject_consistency": 0.9538328014314175,
+  "background_consistency": 0.9015858968098959,
+  "temporal_flickering": 0.9734240457123401,
+  "motion_smoothness": 0.9817962331096858,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6063616275787354,
+  "imaging_quality": 58.06360476778955
+ },
+ "coppie_wan__00269.mp4": {
+  "subject_consistency": 0.972779082134366,
+  "background_consistency": 0.9464365641276041,
+  "temporal_flickering": 0.9835380479401233,
+  "motion_smoothness": 0.9871185454408068,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5051819086074829,
+  "imaging_quality": 67.6490375479472
+ },
+ "prompt_wan__wan_microv_no_ombrello.mp4": {
+  "subject_consistency": 0.8938342009981474,
+  "background_consistency": 0.8690439860026041,
+  "temporal_flickering": 0.9527784160539216,
+  "motion_smoothness": 0.9870918002436797,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.47152137756347656,
+  "imaging_quality": 44.26463402423662
+ },
+ "riferimenti__h3_ref2va_parla.mp4": {
+  "subject_consistency": 0.9904393733032351,
+  "background_consistency": 0.9518864329268293,
+  "temporal_flickering": 0.9954162340538174,
+  "motion_smoothness": 0.9961385478632307,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4987283945083618,
+  "imaging_quality": 74.16269197771626
+ },
+ "seed_durata__ltx_seed_4.mp4": {
+  "subject_consistency": 0.939073944153885,
+  "background_consistency": 0.9406178792317709,
+  "temporal_flickering": 0.9826818372689041,
+  "motion_smoothness": 0.9931590417544739,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5910528898239136,
+  "imaging_quality": 48.36165555973643
+ },
+ "seed_durata__h3_t2va_medio.mp4": {
+  "subject_consistency": 0.9215533554069395,
+  "background_consistency": 0.929661696519309,
+  "temporal_flickering": 0.9774355701371735,
+  "motion_smoothness": 0.9945624514276952,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5615408420562744,
+  "imaging_quality": 31.000267151863344
+ },
+ "seed_durata__ltx_seed_3.mp4": {
+  "subject_consistency": 0.9561323203767339,
+  "background_consistency": 0.955535888671875,
+  "temporal_flickering": 0.9860686461130778,
+  "motion_smoothness": 0.9941074610968474,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5765165686607361,
+  "imaging_quality": 48.05959178491966
+ },
+ "coppie_ltx__00247.mp4": {
+  "subject_consistency": 0.9856688398867846,
+  "background_consistency": 0.9701639811197916,
+  "temporal_flickering": 0.9964067961655411,
+  "motion_smoothness": 0.9962399355986019,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.4709150791168213,
+  "imaging_quality": 41.56932461138853
+ },
+ "coppie_wan__id13_0001.mp4": {
+  "subject_consistency": 0.9699417346467575,
+  "background_consistency": 0.9518407185872396,
+  "temporal_flickering": 0.9905702693789613,
+  "motion_smoothness": 0.9934233482626788,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5626550316810608,
+  "imaging_quality": 64.79027073653702
+ },
+ "coppie_wan__00082.mp4": {
+  "subject_consistency": 0.9577260197450718,
+  "background_consistency": 0.9490814208984375,
+  "temporal_flickering": 0.9901352209203383,
+  "motion_smoothness": 0.99308190615868,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.48897337913513184,
+  "imaging_quality": 72.09278429169015
+ },
+ "i2v__micro_gira_testa.mp4": {
+  "subject_consistency": 0.9146419257546464,
+  "background_consistency": 0.9305826822916666,
+  "temporal_flickering": 0.9809815556395287,
+  "motion_smoothness": 0.9931142048689885,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5140328407287598,
+  "imaging_quality": 70.99523147111087
+ },
+ "coppie_wan__00194.mp4": {
+  "subject_consistency": 0.9667629217728972,
+  "background_consistency": 0.9544245402018229,
+  "temporal_flickering": 0.9860253156400194,
+  "motion_smoothness": 0.9906056257634381,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.6304225921630859,
+  "imaging_quality": 62.94515696260118
+ },
+ "i2v__i2v_P4_regia.mp4": {
+  "subject_consistency": 0.9864870365709066,
+  "background_consistency": 0.9646835327148438,
+  "temporal_flickering": 0.9914181886934766,
+  "motion_smoothness": 0.9920307786449366,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.571463942527771,
+  "imaging_quality": 74.43724406134221
+ },
+ "coppie_wan__00068.mp4": {
+  "subject_consistency": 0.9881693702191114,
+  "background_consistency": 0.9030431111653646,
+  "temporal_flickering": 0.9932491989696727,
+  "motion_smoothness": 0.9941008196936714,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.30572932958602905,
+  "imaging_quality": 59.909206547687965
+ },
+ "prompt_wan__wan_struttura_cronologico.mp4": {
+  "subject_consistency": 0.9465206566577157,
+  "background_consistency": 0.9399566650390625,
+  "temporal_flickering": 0.9942143482320449,
+  "motion_smoothness": 0.995911754081585,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.5096966624259949,
+  "imaging_quality": 40.55494410721297
+ },
+ "prompt_wan__wan_scala_3.mp4": {
+  "subject_consistency": 0.9373028722281257,
+  "background_consistency": 0.9315694173177084,
+  "temporal_flickering": 0.9737727352217131,
+  "motion_smoothness": 0.9848987656530405,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.6675631403923035,
+  "imaging_quality": 54.43792760003473
+ },
+ "prompt_wan__wan_scala_4.mp4": {
+  "subject_consistency": 0.9432259335493048,
+  "background_consistency": 0.9356231689453125,
+  "temporal_flickering": 0.9773656003615435,
+  "motion_smoothness": 0.9895477582350715,
+  "dynamic_degree": 1.0,
+  "aesthetic_quality": 0.7130226492881775,
+  "imaging_quality": 46.01553726196289
+ },
+ "i2v__i2v_P0_vuoto.mp4": {
+  "subject_consistency": 0.9923470513895154,
+  "background_consistency": 0.9788691202799479,
+  "temporal_flickering": 0.9878165525548598,
+  "motion_smoothness": 0.9894624541289574,
+  "dynamic_degree": 0.0,
+  "aesthetic_quality": 0.5702962279319763,
+  "imaging_quality": 74.15444828308735
+ }
+}
