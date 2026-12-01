@@ -1,0 +1,13 @@
+target,swapper,sim_sorgente,sim_bersaglio,frame_con_volto
+real_real_00135,inswapper_128,0.711,0.217,1.0
+real_real_00135,hyperswap_1a_256,0.606,0.26,1.0
+real_real_00135,simswap_256,0.578,0.212,1.0
+real_real_00135,ghost_2_256,0.698,0.093,1.0
+real_real_00135,blendswap_256,0.521,0.154,1.0
+real_real_00135,hyperswap_1a_256+GFPGAN,0.606,0.207,1.0
+real_real_00136,inswapper_128,0.777,0.046,1.0
+real_real_00136,hyperswap_1a_256,0.633,0.117,1.0
+real_real_00136,simswap_256,0.52,0.172,1.0
+real_real_00136,ghost_2_256,0.685,0.06,1.0
+real_real_00136,blendswap_256,0.491,0.15,1.0
+real_real_00136,hyperswap_1a_256+GFPGAN,0.585,0.105,1.0

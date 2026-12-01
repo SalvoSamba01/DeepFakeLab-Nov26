@@ -1,0 +1,26 @@
+# OpenVoice V2 (convertitore di timbro). Il pacchetto openvoice si installa in post_install.sh con --no-deps
+# (le sue dipendenze dichiarate non si installano su Python moderno: faster-whisper richiede 'av' da compilare).
+name: dfl-openvoice
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - torchaudio
+      - "numpy<2"
+      - "setuptools<81"
+      - librosa
+      - scipy
+      - soundfile
+      - pydub
+      - wavmark
+      - eng_to_ipa
+      - inflect
+      - unidecode
+      - pypinyin
+      - cn2an
+      - jieba
+      - langid
+      - num2words
+      - huggingface_hub

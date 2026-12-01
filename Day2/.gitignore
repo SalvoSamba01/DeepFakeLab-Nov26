@@ -1,0 +1,8 @@
+models_cache/
+assets/third_party/
+external/
+logs/
+outputs/test_cieco/test_cieco/
+outputs/media_giorno1/vid/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+detector,acc,auc,eer
+CLIP probe,0.979,0.998,0.041
+CLIP probe (split errato per frame),0.997,1.0,0.0
+Frequenza + LR,0.913,0.951,0.083
+ResNet-18 fine-tuned,0.951,0.996,0.034

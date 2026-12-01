@@ -1,0 +1,13 @@
+target,swapper,file,sec,ok
+real_real_00135,inswapper_128,real_real_00135__inswapper_128.mp4,33.6,True
+real_real_00135,hyperswap_1a_256,real_real_00135__hyperswap_1a_256.mp4,34.4,True
+real_real_00135,simswap_256,real_real_00135__simswap_256.mp4,31.9,True
+real_real_00135,ghost_2_256,real_real_00135__ghost_2_256.mp4,36.1,True
+real_real_00135,blendswap_256,real_real_00135__blendswap_256.mp4,43.3,True
+real_real_00135,hyperswap_1a_256+GFPGAN,real_real_00135__hyperswap_1a_256+enh.mp4,75.4,True
+real_real_00136,inswapper_128,real_real_00136__inswapper_128.mp4,34.0,True
+real_real_00136,hyperswap_1a_256,real_real_00136__hyperswap_1a_256.mp4,35.9,True
+real_real_00136,simswap_256,real_real_00136__simswap_256.mp4,29.8,True
+real_real_00136,ghost_2_256,real_real_00136__ghost_2_256.mp4,37.2,True
+real_real_00136,blendswap_256,real_real_00136__blendswap_256.mp4,40.6,True
+real_real_00136,hyperswap_1a_256+GFPGAN,real_real_00136__hyperswap_1a_256+enh.mp4,75.3,True

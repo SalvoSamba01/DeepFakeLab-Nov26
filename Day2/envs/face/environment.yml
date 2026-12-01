@@ -1,0 +1,36 @@
+# Face swap / reenactment / lip sync.
+name: dfl-face
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - opencv-python-headless
+      - numpy
+      - scipy
+      - pillow
+      - tqdm
+      - insightface
+      - onnxruntime-gpu
+      - mediapipe
+      - pandas
+      - matplotlib
+      - scikit-image
+      - imageio
+      - imageio-ffmpeg
+      # FaceFusion e LivePortrait (repository clonati da tools/install_third_party.sh)
+      - onnx
+      - gradio
+      - gradio-rangeslider
+      - tyro
+      - lmdb
+      - pykalman
+      - albumentations
+      - ffmpeg-python
+      - ipywidgets
+      - ipykernel
+      - nbformat
+      - nbconvert
+      - jupyterlab

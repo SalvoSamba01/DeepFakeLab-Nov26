@@ -1,0 +1,211 @@
+tipo,gruppo,label,strumento,origine,file
+video,video generati,fake,ltx2,outputs/text_to_video_confronto/ltx2_parlato.mp4,video_generati__ltx2_parlato.mp4
+video,video generati,fake,ltx2,outputs/text_to_video_confronto/ltx2_persona.mp4,video_generati__ltx2_persona.mp4
+video,video generati,fake,wan22_14b,outputs/text_to_video_confronto/wan22_14b_parlato.mp4,video_generati__wan22_14b_parlato.mp4
+video,video generati,fake,wan22_14b,outputs/text_to_video_confronto/wan22_14b_persona.mp4,video_generati__wan22_14b_persona.mp4
+video,video generati,fake,wan22_5b,outputs/text_to_video_confronto/wan22_5b_parlato.mp4,video_generati__wan22_5b_parlato.mp4
+video,video generati,fake,wan22_5b,outputs/text_to_video_confronto/wan22_5b_persona.mp4,video_generati__wan22_5b_persona.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v.mp4,video_generati__i2v.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v_P0_vuoto.mp4,video_generati__i2v_P0_vuoto.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v_P1_generico.mp4,video_generati__i2v_P1_generico.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v_P2_azione.mp4,video_generati__i2v_P2_azione.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v_P3_dettagliato.mp4,video_generati__i2v_P3_dettagliato.mp4
+video,video generati,fake,i2v,outputs/image_to_video/i2v_P4_regia.mp4,video_generati__i2v_P4_regia.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_annuisce.mp4,video_generati__micro_annuisce.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_gira_lentamente.mp4,video_generati__micro_gira_lentamente.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_gira_testa.mp4,video_generati__micro_gira_testa.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_gira_velocemente.mp4,video_generati__micro_gira_velocemente.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_guarda_giu.mp4,video_generati__micro_guarda_giu.mp4
+video,video generati,fake,micro,outputs/image_to_video/micro_ride.mp4,video_generati__micro_ride.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_0.mp4,video_generati__seed_0.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_1.mp4,video_generati__seed_1.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_2.mp4,video_generati__seed_2.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_3.mp4,video_generati__seed_3.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_4.mp4,video_generati__seed_4.mp4
+video,video generati,fake,seed,outputs/image_to_video/seed_5.mp4,video_generati__seed_5.mp4
+video,video generati,fake,h3,outputs/reference_to_video/h3_ref2va_cammina.mp4,video_generati__h3_ref2va_cammina.mp4
+video,video generati,fake,h3,outputs/reference_to_video/h3_ref2va_parla.mp4,video_generati__h3_ref2va_parla.mp4
+video,face swap,fake,blendswap,outputs/face_swap/real_real_00005__blendswap_256.mp4,face_swap__real_real_00005__blendswap_256.mp4
+video,face swap,fake,ghost,outputs/face_swap/real_real_00005__ghost_2_256.mp4,face_swap__real_real_00005__ghost_2_256.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00005__hyperswap_1a_256+enh.mp4,face_swap__real_real_00005__hyperswap_1a_256+enh.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00005__hyperswap_1a_256.mp4,face_swap__real_real_00005__hyperswap_1a_256.mp4
+video,face swap,fake,inswapper,outputs/face_swap/real_real_00005__inswapper_128.mp4,face_swap__real_real_00005__inswapper_128.mp4
+video,face swap,fake,simswap,outputs/face_swap/real_real_00005__simswap_256.mp4,face_swap__real_real_00005__simswap_256.mp4
+video,face swap,fake,blendswap,outputs/face_swap/real_real_00135__blendswap_256.mp4,face_swap__real_real_00135__blendswap_256.mp4
+video,face swap,fake,ghost,outputs/face_swap/real_real_00135__ghost_2_256.mp4,face_swap__real_real_00135__ghost_2_256.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00135__hyperswap_1a_256+enh.mp4,face_swap__real_real_00135__hyperswap_1a_256+enh.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00135__hyperswap_1a_256.mp4,face_swap__real_real_00135__hyperswap_1a_256.mp4
+video,face swap,fake,inswapper,outputs/face_swap/real_real_00135__inswapper_128.mp4,face_swap__real_real_00135__inswapper_128.mp4
+video,face swap,fake,simswap,outputs/face_swap/real_real_00135__simswap_256.mp4,face_swap__real_real_00135__simswap_256.mp4
+video,face swap,fake,blendswap,outputs/face_swap/real_real_00136__blendswap_256.mp4,face_swap__real_real_00136__blendswap_256.mp4
+video,face swap,fake,ghost,outputs/face_swap/real_real_00136__ghost_2_256.mp4,face_swap__real_real_00136__ghost_2_256.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00136__hyperswap_1a_256+enh.mp4,face_swap__real_real_00136__hyperswap_1a_256+enh.mp4
+video,face swap,fake,hyperswap,outputs/face_swap/real_real_00136__hyperswap_1a_256.mp4,face_swap__real_real_00136__hyperswap_1a_256.mp4
+video,face swap,fake,inswapper,outputs/face_swap/real_real_00136__inswapper_128.mp4,face_swap__real_real_00136__inswapper_128.mp4
+video,face swap,fake,simswap,outputs/face_swap/real_real_00136__simswap_256.mp4,face_swap__real_real_00136__simswap_256.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/reale_d0/real_real_00039_f0100--d0.mp4,reenactment__real_real_00039_f0100--d0.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/reale_d12/real_real_00039_f0100--d12.mp4,reenactment__real_real_00039_f0100--d12.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/reale_d14/real_real_00039_f0100--d14.mp4,reenactment__real_real_00039_f0100--d14.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/sintetica_d0/zimage_ritratto--d0.mp4,reenactment__zimage_ritratto--d0.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/sintetica_d12/zimage_ritratto--d12.mp4,reenactment__zimage_ritratto--d12.mp4
+video,reenactment,fake,LivePortrait,outputs/reenactment/sintetica_d14/zimage_ritratto--d14.mp4,reenactment__zimage_ritratto--d14.mp4
+audio,reale,real,voce reale,assets/voci6/spk0_real0.wav,reale__spk0_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk0_real1.wav,reale__spk0_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk1_real0.wav,reale__spk1_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk1_real1.wav,reale__spk1_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk1_real2.wav,reale__spk1_real2.wav
+audio,reale,real,voce reale,assets/voci6/spk1_real3.wav,reale__spk1_real3.wav
+audio,reale,real,voce reale,assets/voci6/spk2_real0.wav,reale__spk2_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk2_real1.wav,reale__spk2_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk2_real2.wav,reale__spk2_real2.wav
+audio,reale,real,voce reale,assets/voci6/spk2_real3.wav,reale__spk2_real3.wav
+audio,reale,real,voce reale,assets/voci6/spk3_real0.wav,reale__spk3_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk3_real1.wav,reale__spk3_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk3_real2.wav,reale__spk3_real2.wav
+audio,reale,real,voce reale,assets/voci6/spk3_real3.wav,reale__spk3_real3.wav
+audio,reale,real,voce reale,assets/voci6/spk4_real0.wav,reale__spk4_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk4_real1.wav,reale__spk4_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk4_real2.wav,reale__spk4_real2.wav
+audio,reale,real,voce reale,assets/voci6/spk4_real3.wav,reale__spk4_real3.wav
+audio,reale,real,voce reale,assets/voci6/spk5_real0.wav,reale__spk5_real0.wav
+audio,reale,real,voce reale,assets/voci6/spk5_real1.wav,reale__spk5_real1.wav
+audio,reale,real,voce reale,assets/voci6/spk5_real2.wav,reale__spk5_real2.wav
+audio,reale,real,voce reale,assets/voci6/spk5_real3.wav,reale__spk5_real3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_len_20.wav,TTS_XTTS_F5__f5_len_20.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_len_5 .wav,TTS_XTTS_F5__f5_len_5 .wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_len_50.wav,TTS_XTTS_F5__f5_len_50.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s0.wav,TTS_XTTS_F5__f5_s0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s1.wav,TTS_XTTS_F5__f5_s1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s2.wav,TTS_XTTS_F5__f5_s2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s3.wav,TTS_XTTS_F5__f5_s3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s4.wav,TTS_XTTS_F5__f5_s4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_s5.wav,TTS_XTTS_F5__f5_s5.wav
+audio,"TTS (XTTS, F5)",fake,LivePortrait,outputs/clonazione_parlanti_seed/f5_speed0.7.wav,TTS_XTTS_F5__f5_speed0.7.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_speed1.0.wav,TTS_XTTS_F5__f5_speed1.0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_speed1.3.wav,TTS_XTTS_F5__f5_speed1.3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk0.wav,TTS_XTTS_F5__f5_spk0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk1.wav,TTS_XTTS_F5__f5_spk1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk2.wav,TTS_XTTS_F5__f5_spk2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk3.wav,TTS_XTTS_F5__f5_spk3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk4.wav,TTS_XTTS_F5__f5_spk4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/f5_spk5.wav,TTS_XTTS_F5__f5_spk5.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_len_20.wav,TTS_XTTS_F5__xt_len_20.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_len_5 .wav,TTS_XTTS_F5__xt_len_5 .wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_len_50.wav,TTS_XTTS_F5__xt_len_50.wav
+audio,"TTS (XTTS, F5)",fake,LivePortrait,outputs/clonazione_parlanti_seed/xt_speed0.7.wav,TTS_XTTS_F5__xt_speed0.7.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_speed1.0.wav,TTS_XTTS_F5__xt_speed1.0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_speed1.3.wav,TTS_XTTS_F5__xt_speed1.3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s0.wav,TTS_XTTS_F5__xt_t0.3_s0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s1.wav,TTS_XTTS_F5__xt_t0.3_s1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s2.wav,TTS_XTTS_F5__xt_t0.3_s2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s3.wav,TTS_XTTS_F5__xt_t0.3_s3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s4.wav,TTS_XTTS_F5__xt_t0.3_s4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.3_s5.wav,TTS_XTTS_F5__xt_t0.3_s5.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s0.wav,TTS_XTTS_F5__xt_t0.65_s0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s1.wav,TTS_XTTS_F5__xt_t0.65_s1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s2.wav,TTS_XTTS_F5__xt_t0.65_s2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s3.wav,TTS_XTTS_F5__xt_t0.65_s3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s4.wav,TTS_XTTS_F5__xt_t0.65_s4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t0.65_s5.wav,TTS_XTTS_F5__xt_t0.65_s5.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s0.wav,TTS_XTTS_F5__xt_t1.0_s0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s1.wav,TTS_XTTS_F5__xt_t1.0_s1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s2.wav,TTS_XTTS_F5__xt_t1.0_s2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s3.wav,TTS_XTTS_F5__xt_t1.0_s3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s4.wav,TTS_XTTS_F5__xt_t1.0_s4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xt_t1.0_s5.wav,TTS_XTTS_F5__xt_t1.0_s5.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk0.wav,TTS_XTTS_F5__xtts_spk0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk1.wav,TTS_XTTS_F5__xtts_spk1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk2.wav,TTS_XTTS_F5__xtts_spk2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk3.wav,TTS_XTTS_F5__xtts_spk3.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk4.wav,TTS_XTTS_F5__xtts_spk4.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_parlanti_seed,outputs/clonazione_parlanti_seed/xtts_spk5.wav,TTS_XTTS_F5__xtts_spk5.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/xtts_spk0.wav,TTS_XTTS_F5__xtts_spk0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/xtts_spk1.wav,TTS_XTTS_F5__xtts_spk1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/xtts_spk2.wav,TTS_XTTS_F5__xtts_spk2.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/f5_spk0.wav,TTS_XTTS_F5__f5_spk0.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/f5_spk1.wav,TTS_XTTS_F5__f5_spk1.wav
+audio,"TTS (XTTS, F5)",fake,clonazione_vocale,outputs/clonazione_vocale/f5_spk2.wav,TTS_XTTS_F5__f5_spk2.wav
+audio,"TTS (XTTS, F5)",fake,tts_multilingue_musica,outputs/tts_multilingue_musica/xtts_spk0_en.wav,TTS_XTTS_F5__xtts_spk0_en.wav
+audio,"TTS (XTTS, F5)",fake,tts_multilingue_musica,outputs/tts_multilingue_musica/xtts_spk0_es.wav,TTS_XTTS_F5__xtts_spk0_es.wav
+audio,"TTS (XTTS, F5)",fake,tts_multilingue_musica,outputs/tts_multilingue_musica/xtts_spk0_fr.wav,TTS_XTTS_F5__xtts_spk0_fr.wav
+audio,"TTS (XTTS, F5)",fake,tts_multilingue_musica,outputs/tts_multilingue_musica/xtts_spk0_it.wav,TTS_XTTS_F5__xtts_spk0_it.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk0_to_spk1.wav,voice_conversion_FreeVC__free_spk0_to_spk1.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk0_to_spk2.wav,voice_conversion_FreeVC__free_spk0_to_spk2.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk0_to_spk3.wav,voice_conversion_FreeVC__free_spk0_to_spk3.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk0_to_spk4.wav,voice_conversion_FreeVC__free_spk0_to_spk4.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk0_to_spk5.wav,voice_conversion_FreeVC__free_spk0_to_spk5.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk1_to_spk0.wav,voice_conversion_FreeVC__free_spk1_to_spk0.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk1_to_spk2.wav,voice_conversion_FreeVC__free_spk1_to_spk2.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk1_to_spk3.wav,voice_conversion_FreeVC__free_spk1_to_spk3.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk1_to_spk4.wav,voice_conversion_FreeVC__free_spk1_to_spk4.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk1_to_spk5.wav,voice_conversion_FreeVC__free_spk1_to_spk5.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk2_to_spk0.wav,voice_conversion_FreeVC__free_spk2_to_spk0.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk2_to_spk1.wav,voice_conversion_FreeVC__free_spk2_to_spk1.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk2_to_spk3.wav,voice_conversion_FreeVC__free_spk2_to_spk3.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk2_to_spk4.wav,voice_conversion_FreeVC__free_spk2_to_spk4.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk2_to_spk5.wav,voice_conversion_FreeVC__free_spk2_to_spk5.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk3_to_spk0.wav,voice_conversion_FreeVC__free_spk3_to_spk0.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk3_to_spk1.wav,voice_conversion_FreeVC__free_spk3_to_spk1.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk3_to_spk2.wav,voice_conversion_FreeVC__free_spk3_to_spk2.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk3_to_spk4.wav,voice_conversion_FreeVC__free_spk3_to_spk4.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk3_to_spk5.wav,voice_conversion_FreeVC__free_spk3_to_spk5.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk4_to_spk0.wav,voice_conversion_FreeVC__free_spk4_to_spk0.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk4_to_spk1.wav,voice_conversion_FreeVC__free_spk4_to_spk1.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk4_to_spk2.wav,voice_conversion_FreeVC__free_spk4_to_spk2.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk4_to_spk3.wav,voice_conversion_FreeVC__free_spk4_to_spk3.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk4_to_spk5.wav,voice_conversion_FreeVC__free_spk4_to_spk5.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk5_to_spk0.wav,voice_conversion_FreeVC__free_spk5_to_spk0.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk5_to_spk1.wav,voice_conversion_FreeVC__free_spk5_to_spk1.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk5_to_spk2.wav,voice_conversion_FreeVC__free_spk5_to_spk2.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk5_to_spk3.wav,voice_conversion_FreeVC__free_spk5_to_spk3.wav
+audio,voice conversion FreeVC,fake,vc,outputs/voice_conversion_emozione/vc/free_spk5_to_spk4.wav,voice_conversion_FreeVC__free_spk5_to_spk4.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk0_to_spk1.wav,voice_conversion_kNN-VC__knn_spk0_to_spk1.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk0_to_spk2.wav,voice_conversion_kNN-VC__knn_spk0_to_spk2.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk0_to_spk3.wav,voice_conversion_kNN-VC__knn_spk0_to_spk3.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk0_to_spk4.wav,voice_conversion_kNN-VC__knn_spk0_to_spk4.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk0_to_spk5.wav,voice_conversion_kNN-VC__knn_spk0_to_spk5.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk1_to_spk0.wav,voice_conversion_kNN-VC__knn_spk1_to_spk0.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk1_to_spk2.wav,voice_conversion_kNN-VC__knn_spk1_to_spk2.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk1_to_spk3.wav,voice_conversion_kNN-VC__knn_spk1_to_spk3.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk1_to_spk4.wav,voice_conversion_kNN-VC__knn_spk1_to_spk4.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk1_to_spk5.wav,voice_conversion_kNN-VC__knn_spk1_to_spk5.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk2_to_spk0.wav,voice_conversion_kNN-VC__knn_spk2_to_spk0.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk2_to_spk1.wav,voice_conversion_kNN-VC__knn_spk2_to_spk1.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk2_to_spk3.wav,voice_conversion_kNN-VC__knn_spk2_to_spk3.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk2_to_spk4.wav,voice_conversion_kNN-VC__knn_spk2_to_spk4.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk2_to_spk5.wav,voice_conversion_kNN-VC__knn_spk2_to_spk5.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk3_to_spk0.wav,voice_conversion_kNN-VC__knn_spk3_to_spk0.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk3_to_spk1.wav,voice_conversion_kNN-VC__knn_spk3_to_spk1.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk3_to_spk2.wav,voice_conversion_kNN-VC__knn_spk3_to_spk2.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk3_to_spk4.wav,voice_conversion_kNN-VC__knn_spk3_to_spk4.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk3_to_spk5.wav,voice_conversion_kNN-VC__knn_spk3_to_spk5.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk4_to_spk0.wav,voice_conversion_kNN-VC__knn_spk4_to_spk0.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk4_to_spk1.wav,voice_conversion_kNN-VC__knn_spk4_to_spk1.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk4_to_spk2.wav,voice_conversion_kNN-VC__knn_spk4_to_spk2.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk4_to_spk3.wav,voice_conversion_kNN-VC__knn_spk4_to_spk3.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk4_to_spk5.wav,voice_conversion_kNN-VC__knn_spk4_to_spk5.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk5_to_spk0.wav,voice_conversion_kNN-VC__knn_spk5_to_spk0.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk5_to_spk1.wav,voice_conversion_kNN-VC__knn_spk5_to_spk1.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk5_to_spk2.wav,voice_conversion_kNN-VC__knn_spk5_to_spk2.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk5_to_spk3.wav,voice_conversion_kNN-VC__knn_spk5_to_spk3.wav
+audio,voice conversion kNN-VC,fake,vc,outputs/voice_conversion_emozione/vc/knn_spk5_to_spk4.wav,voice_conversion_kNN-VC__knn_spk5_to_spk4.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk1_to_spk2.wav,voice_conversion_OpenVoice__ov_spk1_to_spk2.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk1_to_spk3.wav,voice_conversion_OpenVoice__ov_spk1_to_spk3.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk1_to_spk4.wav,voice_conversion_OpenVoice__ov_spk1_to_spk4.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk1_to_spk5.wav,voice_conversion_OpenVoice__ov_spk1_to_spk5.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk2_to_spk1.wav,voice_conversion_OpenVoice__ov_spk2_to_spk1.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk2_to_spk3.wav,voice_conversion_OpenVoice__ov_spk2_to_spk3.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk2_to_spk4.wav,voice_conversion_OpenVoice__ov_spk2_to_spk4.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk2_to_spk5.wav,voice_conversion_OpenVoice__ov_spk2_to_spk5.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk3_to_spk1.wav,voice_conversion_OpenVoice__ov_spk3_to_spk1.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk3_to_spk2.wav,voice_conversion_OpenVoice__ov_spk3_to_spk2.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk3_to_spk4.wav,voice_conversion_OpenVoice__ov_spk3_to_spk4.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk3_to_spk5.wav,voice_conversion_OpenVoice__ov_spk3_to_spk5.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk4_to_spk1.wav,voice_conversion_OpenVoice__ov_spk4_to_spk1.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk4_to_spk2.wav,voice_conversion_OpenVoice__ov_spk4_to_spk2.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk4_to_spk3.wav,voice_conversion_OpenVoice__ov_spk4_to_spk3.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk4_to_spk5.wav,voice_conversion_OpenVoice__ov_spk4_to_spk5.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk5_to_spk1.wav,voice_conversion_OpenVoice__ov_spk5_to_spk1.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk5_to_spk2.wav,voice_conversion_OpenVoice__ov_spk5_to_spk2.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk5_to_spk3.wav,voice_conversion_OpenVoice__ov_spk5_to_spk3.wav
+audio,voice conversion OpenVoice,fake,ov,outputs/openvoice_evoluzione_tool/ov/ov_spk5_to_spk4.wav,voice_conversion_OpenVoice__ov_spk5_to_spk4.wav

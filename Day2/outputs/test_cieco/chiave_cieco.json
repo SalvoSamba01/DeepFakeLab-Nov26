@@ -1,0 +1,86 @@
+[
+ {
+  "numero": 1,
+  "tipo": "video",
+  "file": "01.mp4",
+  "risposta": "reale",
+  "origine": "video reale"
+ },
+ {
+  "numero": 2,
+  "tipo": "immagine",
+  "file": "02.png",
+  "risposta": "sintetico",
+  "origine": "generata con zimage"
+ },
+ {
+  "numero": 3,
+  "tipo": "video",
+  "file": "03.mp4",
+  "risposta": "reale",
+  "origine": "video reale"
+ },
+ {
+  "numero": 4,
+  "tipo": "audio",
+  "file": "04.wav",
+  "risposta": "sintetico",
+  "origine": "voice conversion OpenVoice"
+ },
+ {
+  "numero": 5,
+  "tipo": "video",
+  "file": "05.mp4",
+  "risposta": "sintetico",
+  "origine": "video generati (i2v)"
+ },
+ {
+  "numero": 6,
+  "tipo": "audio",
+  "file": "06.wav",
+  "risposta": "reale",
+  "origine": "voce reale"
+ },
+ {
+  "numero": 7,
+  "tipo": "audio",
+  "file": "07.wav",
+  "risposta": "sintetico",
+  "origine": "TTS (XTTS, F5)"
+ },
+ {
+  "numero": 8,
+  "tipo": "audio",
+  "file": "08.wav",
+  "risposta": "reale",
+  "origine": "voce reale"
+ },
+ {
+  "numero": 9,
+  "tipo": "video",
+  "file": "09.mp4",
+  "risposta": "sintetico",
+  "origine": "face swap (hyperswap)"
+ },
+ {
+  "numero": 10,
+  "tipo": "immagine",
+  "file": "10.png",
+  "risposta": "reale",
+  "origine": "fotogramma di un video reale"
+ },
+ {
+  "numero": 11,
+  "tipo": "immagine",
+  "file": "11.png",
+  "risposta": "reale",
+  "origine": "fotogramma di un video reale"
+ },
+ {
+  "numero": 12,
+  "tipo": "immagine",
+  "file": "12.png",
+  "risposta": "sintetico",
+  "origine": "generata con sdxl"
+ }
+]

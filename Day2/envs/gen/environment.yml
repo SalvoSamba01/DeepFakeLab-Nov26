@@ -1,0 +1,37 @@
+# Generazione immagini + video (diffusers) e modelli di diffusione "toy".
+name: dfl-gen
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - "diffusers @ https://github.com/huggingface/diffusers/archive/a3e0b8ec235c27a6c17a21976daf7fd32d819d05.zip"   # LTX-2.5 / MiniMax H3 richiedono la versione da main
+      - transformers
+      - accelerate
+      - safetensors
+      - sentencepiece
+      - ftfy
+      - protobuf
+      - peft
+      - bitsandbytes
+      - opencv-python-headless
+      - imageio
+      - imageio-ffmpeg
+      - av
+      - pillow
+      - numpy
+      - scipy
+      - scikit-learn
+      - matplotlib
+      - pandas
+      - tqdm
+      - insightface          # embedding facciale (ArcFace) per la deriva d'identita'
+      - onnxruntime-gpu      # MAI installare anche 'onnxruntime' nello stesso env
+      - lpips
+      - ipywidgets
+      - ipykernel
+      - nbformat
+      - nbconvert
+      - jupyterlab

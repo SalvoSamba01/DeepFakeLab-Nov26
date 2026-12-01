@@ -1,0 +1,33 @@
+# Sintesi vocale, voice conversion, musica, watermark audio, detector audio.
+name: dfl-audio
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - torchaudio
+      - "transformers>=4.57,<5"     # coqui-tts non e' ancora compatibile con transformers 5
+      - "huggingface_hub<1.0"
+      - "protobuf<6.34"
+      - accelerate
+      - librosa
+      - "setuptools<81"
+      - soundfile
+      - imageio-ffmpeg
+      - scipy
+      - numpy
+      - pandas
+      - matplotlib
+      - tqdm
+      - audioseal
+      - speechbrain
+      - datasets
+      - coqui-tts            # XTTS-v2 (fork mantenuto di Coqui TTS)
+      - coqpit-config
+      - f5-tts
+      - ipywidgets
+      - ipykernel
+      - nbformat
+      - nbconvert
+      - jupyterlab
