@@ -9,9 +9,9 @@ I notebook sono già eseguiti e contengono tutti i risultati: testi, tabelle, gr
 | Notebook | Kernel | Contenuto |
 |---|---|---|
 | `01_Immagini` | `dfl-gen` | text-to-image (modelli, prompt, seed), editing di immagini reali, artefatti tipici |
-| `02_Volti` | `dfl-face` | face swap con FaceFusion, reenactment con LivePortrait |
+| `02_Face_Swap_Reenactment` | `dfl-face` | face swap con FaceFusion, reenactment con LivePortrait |
 | `03_Video` | `dfl-forensics` | text-to-video, image-to-video e deriva dell'identità, video con audio nativo, reference-to-video, qualità con VBench |
-| `04_Voce` | `dfl-audio` | clonazione vocale, voice conversion ed emozione, OpenVoice, TTS multilingue e musica |
+| `04_Audio` | `dfl-audio` | clonazione vocale, voice conversion ed emozione, OpenVoice, TTS multilingue e musica |
 
 Ogni notebook è diviso in parti indipendenti. Ogni parte inizia con una cella di avvio e si può eseguire da sola.
 
@@ -61,4 +61,4 @@ Note:
 2. Scegliere il kernel indicato nella tabella dei notebook.
 3. Eseguire una parte a partire dalla sua cella di avvio. Nella cella `PARAMETRI` si possono modificare i valori e rieseguire le celle successive.
 
-I risultati vengono scritti in `outputs/<nome_parte>/` e sostituiscono quelli forniti. Alcune parti usano risultati di altre parti già presenti in `outputs/`: per esempio image-to-video, face swap e reenactment animano il ritratto generato in text-to-image, e reference-to-video usa anche la voce clonata in `04_Voce`.
+I risultati vengono scritti in `outputs/<nome_parte>/` e sostituiscono quelli forniti. Alcune parti usano risultati di altre parti già presenti in `outputs/`: per esempio image-to-video, face swap e reenactment animano il ritratto generato in text-to-image, e reference-to-video usa anche la voce clonata in `04_Audio`.
