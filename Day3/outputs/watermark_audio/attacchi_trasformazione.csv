@@ -1,0 +1,11 @@
+attacco,p_detect_media,recall_p_gt_50
+nessuno,1.0,1.0
+rumore 20 dB,0.447,0.3
+rumore 10 dB,0.229,0.0
+MP3 64k,1.0,1.0
+MP3 24k,0.991,1.0
+passa-basso 4 kHz,1.0,1.0
+8 kHz telefono,1.0,1.0
+velocita' 1.1x,0.413,0.3
+pitch +2 semitoni,0.001,0.0
+taglia primi 1s,0.998,1.0

@@ -1,0 +1,12 @@
+# VBench: qualita' dei video generati (usato da tools/vbench_run.py come processo esterno).
+name: dfl-vbench
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - "numpy<2"
+      - "setuptools<81"      # VBench usa pkg_resources
+      - vbench

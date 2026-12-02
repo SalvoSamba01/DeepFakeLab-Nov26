@@ -1,0 +1,4 @@
+eps/255,successo_UAP_su_test,SSIM,LPIPS,successo_PGD_per_immagine,successo_FGSM_per_immagine
+2,0.019,0.98,0.013,0.904,0.115
+4,0.067,0.931,0.062,0.962,0.096
+8,0.337,0.812,0.166,1.0,0.048

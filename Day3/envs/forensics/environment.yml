@@ -1,0 +1,44 @@
+# Detection, forensics, attacchi adversariali, watermarking, C2PA.
+name: dfl-forensics
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - torchaudio
+      - "diffusers @ https://github.com/huggingface/diffusers/archive/a3e0b8ec235c27a6c17a21976daf7fd32d819d05.zip"   # attacchi di rigenerazione, Tree-Ring
+      - transformers
+      - accelerate
+      - open_clip_torch
+      - timm
+      - opencv-python-headless
+      - av
+      - imageio
+      - imageio-ffmpeg
+      - mediapipe
+      - scikit-image
+      - scikit-learn
+      - scipy
+      - numpy
+      - pandas
+      - matplotlib
+      - seaborn
+      - pillow
+      - tqdm
+      - lpips
+      - adversarial-robustness-toolbox
+      - foolbox
+      - invisible-watermark
+      - c2pa-python
+      - librosa
+      - soundfile
+      - insightface
+      - onnxruntime-gpu
+      - audioseal
+      - ipywidgets
+      - ipykernel
+      - nbformat
+      - nbconvert
+      - jupyterlab

@@ -1,0 +1,42 @@
+# DeepfakeBench (Recce, UCF, ProDet, Effort): usato da tools/dfbench_run.py come processo esterno.
+# dlib da conda-forge (binario: niente compilatore). Versioni bloccate dove il codice le richiede.
+name: dfl-dfbench
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - dlib
+  - pip:
+      - torch
+      - torchvision
+      - "numpy<2"
+      - opencv-python-headless
+      - albumentations==1.1.0
+      - "clip @ https://github.com/openai/CLIP/archive/ded190a052fdf4585bd685cee5bc96e0310d2c93.zip"
+      - efficientnet_pytorch==0.7.1
+      - einops
+      - filterpy
+      - ftfy
+      - fvcore
+      - imgaug==0.4.0
+      - imutils
+      - kornia
+      - loralib
+      - pandas
+      - pretrainedmodels
+      - pyyaml
+      - scikit-image
+      - scikit-learn
+      - scipy
+      - seaborn
+      - segmentation_models_pytorch==0.5.0
+      - simplejson
+      - tensorboard
+      - timm==1.0.25
+      - transformers==5.2.0
+      - yacs
+      - munch
+      - matplotlib
+      - shapely
+      - tqdm
+      - regex

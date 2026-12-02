@@ -1,0 +1,11 @@
+attacco,dwtDct,dwtDctSvd
+nessuno,0.781,1.0
+JPEG 95,0.67,1.0
+JPEG 75,0.547,0.947
+JPEG 50,0.514,0.801
+resize 0.75,0.807,1.0
+resize 0.5,0.807,1.0
+blur 1,0.732,1.0
+rumore 3,0.787,1.0
+rumore 10,0.82,1.0
+crop 90%,0.455,0.641

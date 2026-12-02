@@ -1,0 +1,7 @@
+file,versione,metadati_generazione,manifest_C2PA,sha256,kB
+immagine generata,originale,"Software, parameters",assente,79bb17ac4b4a,1151
+immagine generata,piattaforma (JPEG q85),assenti,assente,22a65b2e0154,102
+immagine generata,screenshot (resize 0.75 + PNG),assenti,assente,f2a2bea03e35,683
+immagine firmata C2PA,originale,assenti,presente,cc7d9ac2ca2e,313
+immagine firmata C2PA,piattaforma (JPEG q85),assenti,assente,c7856a45e8f7,104
+immagine firmata C2PA,screenshot (resize 0.75 + PNG),assenti,assente,dd3f12c08df9,621
